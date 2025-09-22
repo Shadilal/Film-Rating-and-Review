@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browser</title>
+</head>
+<body>
+  <input id="time" type="time" />
+  <input type="button" value="Send Time" id="btn" />
+
+  <script>
+    
+    function calculateDuration(starttime, endtime) {
+    const [sh, sm] = starttime.split(":").map(Number)
+    const [eh, em] = endtime.split(":").map(Number)
+
+    let start = sh * 60 + sm
+    let end = eh * 60 + em
+
+    let duration = end - start
+    if (duration < 0) duration += 24 * 60 // handle midnight case
+
+    return duration
+}
+  duration = calculateDuration("10", "12")
+  console.log(duration)
+  </script>
+</body>
+</html>

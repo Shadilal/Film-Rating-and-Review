@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <form action="">
+    <label for="">Enter A Number</label>
+    <input type="text" name="text1" placeholder="Enter a Number" id="input">
+    <input type="submit" id="btn" value="Submit">
+ </form>
+ <h2 id="output"></h2>
+ <script>
+    
+    document.getElementById('btn').addEventListener("click",(event)=>{
+        event.preventDefault()
+        const UserInput = document.getElementById('input').value
+        const outPut = document.getElementById('output')
+        outPut.innerHTML = OddEven(UserInput)
+       
+            
+    })
+     const OddEven  = (input)=>{
+            if(typeof input !== 'number') return `Invalid Input`
+            return input % 2 == 0? `Even Number` : `Odd Number`
+            
+        }
+   
+ </script>
+</body>
+</html>

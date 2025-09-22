@@ -1,0 +1,22 @@
+.main{
+    border: 1px solid;
+    width: 80px;
+    height: 20px;
+    border-radius: 10px;
+    padding: 3px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    
+}
+.circle{
+    height: 100%;
+    width: 20px;
+    border-radius: 100%;
+    border: 1px solid;
+    top: 50;
+    right: 50;
+    background-color: chocolate;
+    position: absolute;
+    transition: 1s;
+}
